@@ -106,7 +106,7 @@ glib::wrapper! {
     /// # Properties
     /// * progress: [f64] between 0 and 1
     pub struct LoadingIndicator(ObjectSubclass<imp::LoadingIndicator>)
-        @extends gtk::Widget;
+        @extends gtk::Widget, @implements gtk::Accessible, gtk::Buildable, gtk::ConstraintTarget;
 }
 
 impl LoadingIndicator {

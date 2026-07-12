@@ -125,7 +125,7 @@ glib::wrapper! {
     /// * playing: [bool].
     /// Controls whether to display the effect
     pub struct ShimmerEffect(ObjectSubclass<imp::ShimmerEffect>)
-        @extends adw::Bin, gtk::Widget;
+        @extends adw::Bin, gtk::Widget, @implements gtk::Accessible, gtk::Buildable, gtk::ConstraintTarget;
 }
 
 impl ShimmerEffect {

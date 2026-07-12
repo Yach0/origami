@@ -211,7 +211,7 @@ mod imp {
 
 glib::wrapper! {
     pub struct GradientBg(ObjectSubclass<imp::GradientBg>)
-        @extends gtk::Widget, adw::Bin;
+        @extends adw::Bin, gtk::Widget, @implements gtk::Accessible, gtk::Buildable, gtk::ConstraintTarget;
 }
 
 impl GradientBg {
